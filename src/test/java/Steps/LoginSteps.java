@@ -1,9 +1,5 @@
 package Steps;
 
-
-//import io.cucumber.java.en.Given;
-//import io.cucumber.java.en.Then;
-//import io.cucumber.java.en.When;
 import io.cucumber.java.en.*;
 
 public class LoginSteps extends {
@@ -13,13 +9,18 @@ public class LoginSteps extends {
 
     }
 
-    @Given("the user navigates to the login page")
+    @And("the user navigates to the login page")
     public void the_user_navigates_to_the_login_page() {
 
     }
 
-    @When("the user enters valid username and password")
-    public void the_user_enters_valid_username_and_password() {
+    @And("the user enters valid username(.*)$")
+    public void the_user_enters_valid_username(String username) {
+
+    }
+
+   @And("the user enters a valid password (.*)$")
+    public void the_user_enters_valid_password(String password) {
 
     }
 
@@ -31,4 +32,6 @@ public class LoginSteps extends {
     public void the_user_should_be_redirected_to_the_dashboard() {
 
     }
+
+
 }
