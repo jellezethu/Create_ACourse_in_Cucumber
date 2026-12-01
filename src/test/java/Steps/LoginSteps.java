@@ -1,11 +1,21 @@
 package Steps;
 
 import io.cucumber.java.en.*;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 
-public class LoginSteps extends {
+public class LoginSteps {
+
+    WebDriver driver;
 
     @Given("the user is on the home page")
     public void the_user_is_on_the_home_page() {
+        ChromeOptions options = new ChromeOptions();
+        options.addArguments("--headless=new");
+        driver = new ChromeDriver();
+        driver.manage().window().maximize();
+        driver.get("https://ndosisimplifiedautomation.vercel.app/");
 
     }
 
