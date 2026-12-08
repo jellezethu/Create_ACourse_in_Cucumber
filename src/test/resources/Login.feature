@@ -8,3 +8,8 @@ Feature: Login Functionality
     And clicks the login button
     Then the user should be redirected to the dashboard
 
+    Example:
+        | username              | password  |
+        | jelle@gmail.com         | p@ssword  |
+
+
